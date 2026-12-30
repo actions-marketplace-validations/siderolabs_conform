@@ -5,7 +5,8 @@ project_name = "conform"
 github_repo = "siderolabs/conform"
 match_deps = "^github.com/(siderolabs/[a-zA-Z0-9-]+)$"
 
-# previous = -
-# pre_release = true
+previous = "v0.1.0-alpha.32"
+pre_release = true
 
-# [notes]
+[notes]
+
